@@ -1,0 +1,93 @@
+/* Общие стили */
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background: #f4f7f6; 
+    color: #333;
+}
+.container { 
+    max-width: 700px; 
+    margin: 0 auto; 
+    background: #fff; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+h1 { color: #2c3e50; }
+h2, h3 { color: #2c3e50; margin-top: 20px; }
+a { color: #3498db; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Уведомления */
+.alert { 
+    padding: 10px; 
+    border-radius: 4px; 
+    margin-bottom: 15px; 
+}
+.alert-success { background: #d4edda; color: #155724; }
+.alert-error { background: #f8d7da; color: #721c24; }
+
+/* Блок результатов */
+.result-box { 
+    background: #f8f9fa; 
+    border-left: 5px solid #3498db; 
+    padding: 20px; 
+    margin-bottom: 20px; 
+    border-radius: 4px; 
+}
+.result-title { 
+    font-size: 20px; 
+    font-weight: bold; 
+    margin-bottom: 15px; 
+    color: #2c3e50; 
+}
+.bmi-value { font-size: 24px; font-weight: bold; }
+.bmi-category { 
+    font-size: 16px; 
+    padding: 4px 10px; 
+    border-radius: 15px; 
+    color: white; 
+    display: inline-block; 
+    margin-left: 10px; 
+}
+.cat-blue { background: #3498db; }
+.cat-green { background: #2ecc71; }
+.cat-orange { background: #f39c12; }
+.cat-red { background: #e74c3c; }
+.calories-box { 
+    margin-top: 20px; 
+    padding-top: 15px; 
+    border-top: 1px solid #ddd; 
+}
+
+/* Формы */
+form { display: grid; gap: 10px; margin-top: 20px; }
+label { font-weight: bold; }
+input, select { 
+    padding: 8px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    width: 100%; 
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+button { 
+    padding: 10px; 
+    background: #3498db; 
+    color: white; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    font-size: 16px;
+}
+button:hover { background: #2980b9; }
+
+/* Кнопка выхода */
+.logout { 
+    display: inline-block; 
+    margin-top: 20px; 
+    color: #e74c3c; 
+    text-decoration: none; 
+    font-weight: bold;
+}
+.logout:hover { text-decoration: underline; }
